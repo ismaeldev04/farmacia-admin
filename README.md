@@ -1,72 +1,59 @@
-﻿# Sistema de Administración de Farmacia
+<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
-Proyecto para mejorar la administración de una farmacia mediante un sistema moderno y eficiente.
+<p align="center">
+<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+</p>
 
-##  Inicio Rápido
+## About Laravel
 
-### Requisitos Previos
+Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
 
-- Node.js (v18 o superior) o Python 3.8+
-- Git
-- Navegador web moderno
+- [Simple, fast routing engine](https://laravel.com/docs/routing).
+- [Powerful dependency injection container](https://laravel.com/docs/container).
+- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
+- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
+- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
+- [Robust background job processing](https://laravel.com/docs/queues).
+- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
 
-### Instalación Local
+Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
-1. Clonar el repositorio:
-```bash
-git clone https://github.com/tu-usuario/farmacia-admin.git
-cd farmacia-admin
-```
+## Learning Laravel
 
-2. Ejecutar el script de configuración:
-```bash
-# Windows
-.\setup.bat
+Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
 
-# Linux/Mac
-chmod +x setup.sh
-./setup.sh
-```
+If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
-3. Verificar la instalación:
-```bash
-# Para Node.js
-npm start
+## Laravel Sponsors
 
-# Para Python
-python src/app.py
-```
+We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
 
-4. Abrir en el navegador: `http://localhost:3000` (o el puerto que se indique)
+### Premium Partners
 
-##  Estructura del Proyecto
+- **[Vehikl](https://vehikl.com)**
+- **[Tighten Co.](https://tighten.co)**
+- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
+- **[64 Robots](https://64robots.com)**
+- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
+- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
+- **[Redberry](https://redberry.international/laravel-development)**
+- **[Active Logic](https://activelogic.com)**
 
-```
-farmacia-admin/
- README.md
- CONTRIBUTING.md
- .gitignore
- setup.sh / setup.bat
- src/
-     app.js / app.py
-```
+## Contributing
 
-##  Flujo de Trabajo (Gitflow)
+Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
 
-Este proyecto utiliza Gitflow para la gestión de ramas. Consulta [CONTRIBUTING.md](CONTRIBUTING.md) para más detalles.
+## Code of Conduct
 
-### Ramas Principales
+In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
 
-- `main`: Código en producción
-- `develop`: Código en desarrollo
-- `feature/*`: Nuevas funcionalidades
-- `bugfix/*`: Corrección de bugs
-- `hotfix/*`: Correcciones urgentes
+## Security Vulnerabilities
 
-##  Contribución
+If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
 
-Por favor, lee [CONTRIBUTING.md](CONTRIBUTING.md) antes de contribuir al proyecto.
+## License
 
-##  Licencia
-
-Este proyecto es privado y confidencial.
+The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
